@@ -1,6 +1,6 @@
 # kttcat
 
-kttc 是開源設計師，建造規格驅動的世界，以及讓這些世界保持誠實的校驗工具。
+kttc 是開源創作者，建造規格驅動的世界，以及讓這些世界保持誠實的校驗工具。
 
 English version: [README.md](README.md)
 
