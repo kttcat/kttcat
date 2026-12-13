@@ -1,30 +1,33 @@
 # kttcat
 
-Kttc — building ProjectGO, a 3D open world of Hong Kong, and a set of AI workflow skills learned the hard way.
+Open-source designer from Hong Kong. I design specs and small tools
+that other people can build on — machine-readable world specs,
+validation gates, and AI workflow discipline learned the hard way.
 
 Read this in [繁體中文](README.zh-TW.md).
 
-## 🎮 ProjectGO
+## What I build
 
-Tsim Sha Tsui open-world 3D demo in Three.js — a playable web prototype built from real Hong Kong 3D map data (Open3Dhk). Walk, drive, ride and fly through 460 real buildings.
+- [ProjectGO](https://github.com/kttcat/ProjectGO) — Tsim Sha Tsui
+  open-world 3D demo in Three.js, 460 real buildings from Open3Dhk
+  data. Walk, drive, ride, fly. [Play it](https://kttcat.github.io/ProjectGO/)
+  Born from a simple frustration: Hong Kong has open 3D map data,
+  but nothing you can just open in a browser and walk around in.
+- [workflow-skills](https://github.com/kttcat/workflow-skills) — nine
+  workflow skills for Muse: verification, approval, delivery.
+  Each one written after a real mistake cost real time.
+- [tiered-review](https://github.com/kttcat/tiered-review) — three-tier
+  approval for AI agents: approve before high-risk actions, review
+  after low-risk ones, log the routine.
+- [sqlite-audit-log](https://github.com/kttcat/sqlite-audit-log) —
+  append-only audit log, because "the agent said it did it" is not
+  evidence.
 
-- Play it: https://kttcat.github.io/ProjectGO/
-- Repo: [kttcat/ProjectGO](https://github.com/kttcat/ProjectGO)
+## How I work
 
-## 🛡️ AI workflow & audit
+Spec first, machine-readable, validated before merge. I join open
+communities to find out where I'm actually needed — if a spec or
+tool of mine saves your project a bad night, that's the signal.
 
-One system in three parts — rules, then tiers, then a paper trail:
-
-- [workflow-skills](https://github.com/kttcat/workflow-skills) — nine learned workflow skills for Muse: verification, approval, and delivery discipline. Each one written after a real mistake.
-- [tiered-review](https://github.com/kttcat/tiered-review) — three-tier approval framework for AI agents: approve before high-risk actions, review after low-risk ones, log routine work.
-- [sqlite-audit-log](https://github.com/kttcat/sqlite-audit-log) — append-only SQLite audit log with a controlled vocabulary and batch issue tracking.
-
-## 🎨 Brand icons
-
-[brand-icons](https://github.com/kttcat/brand-icons) — brand icons for kttc. and 1uyuu.
-
-## Currently
-
-Building ProjectGO, building AI workflow
-
-Based TPE, HKG
+Based in Hong Kong, heading to Taipei. Open to collaboration on
+spec-driven worlds, validation tooling, and AI workflow governance.
