@@ -1,6 +1,6 @@
 # kttcat
 
-kttc (GitHub: kttcat, alias uyuu) is an independent builder who builds spec-driven worlds and the validation tools that keep them honest.
+kttc is an open source builder who builds spec-driven worlds and the validation tools that keep them honest.
 
 Read this in [繁體中文](README.zh-TW.md).
 
