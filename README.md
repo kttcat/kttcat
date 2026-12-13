@@ -1,8 +1,6 @@
 # kttcat
 
-Open-source designer from Hong Kong. I design specs and small tools
-that other people can build on — machine-readable world specs,
-validation gates, and AI workflow discipline learned the hard way.
+kttc (GitHub: kttcat, alias uyuu) is an independent builder who builds spec-driven worlds and the validation tools that keep them honest.
 
 Read this in [繁體中文](README.zh-TW.md).
 
