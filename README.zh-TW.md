@@ -1,29 +1,34 @@
 # kttcat
 
-kttc 是開源創作者，建造規格驅動的世界，以及讓這些世界保持誠實的校驗工具。
+香港開源創作者，在空間資料與互動 3D 城市之間做作品。
 
 English version: [README.md](README.md)
 
 ## 我做的東西
 
-- [ProjectGO](https://github.com/kttcat/ProjectGO)——尖沙咀開放世界
-  3D demo，Three.js，460 棟 Open3Dhk 真實建築，可步行、開車、
-  騎車、飛行。[試玩](https://kttcat.github.io/ProjectGO/)
-  起點是一個不甘心：香港有開放 3D 地圖資料，卻沒有一個打開
-  瀏覽器就能走進去的地方。
-- [workflow-skills](https://github.com/kttcat/workflow-skills)——九支
-  Muse 工作流程 skills，查證、批准、交付，每一支都是
-  真的吃過虧之後寫的。
-- [tiered-review](https://github.com/kttcat/tiered-review)——AI agent
-  三級審查：高風險事前批、低風險事後看、例行只記 log。
-- [sqlite-audit-log](https://github.com/kttcat/sqlite-audit-log)——
-  只增不改的稽核日誌，因為「agent 說它做了」不算證據。
+- **[ProjectGO](https://github.com/kttcat/ProjectGO)**：以 Web +
+  Three.js 建置的互動 3D 城市原型。
+  - 以 Open3Dhk／CSDI 資料為底的尖沙咀街道步行 demo：460 棟
+    真實建築與來源資料對帳，並修補 148 處地面層／裙樓落差。
+    [開啟 demo](https://kttcat.github.io/ProjectGO/tst/)
+  - Townplace：the-seed 的示範世界與連結場，
+    不是販售的產品。
+    [開啟 demo](https://kttcat.github.io/ProjectGO/townplace/)
+- **[SAO 100 Floors](https://github.com/waterdolphinkiller/sao-100-floors)**：
+  第 7 層層主，負責 Lectio 山城。
+  [已合併 PR](https://github.com/waterdolphinkiller/sao-100-floors/pulls?q=is%3Apr+author%3Akttcat+is%3Amerged)
+- **[the-seed](https://github.com/waterdolphinkiller/the-seed)**：
+  貢獻 Web3D 世界包技法筆記
+  （[#11](https://github.com/waterdolphinkiller/the-seed/pull/11)）。
 
-## 我怎麼做事
+## 我的做法
 
-規格先行、機器可讀、合併前先校驗。我進開源社群，是為了
-確認自己到底在哪裡被需要——我的規格或工具若幫你的專案
-省了一個糟糕的夜晚，那就是訊號。
+規格先行、可機讀、合併前先驗證。方向、設計決策、規格與
+驗收由我負責，工程實作含 AI 協作；進度與量測口徑如實標示。
 
-人在香港，往台北走。歡迎規格驅動世界、校驗工具、
-AI 工作流治理方向的合作。
+## 其他
+
+AI 工作流工具：
+[workflow-skills](https://github.com/kttcat/workflow-skills)、
+[tiered-review](https://github.com/kttcat/tiered-review)、
+[sqlite-audit-log](https://github.com/kttcat/sqlite-audit-log)。
