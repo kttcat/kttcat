@@ -11,8 +11,8 @@ English version: [README.md](README.md)
   - 以 Open3Dhk／CSDI 資料為底的尖沙咀街道步行 demo：460 棟
     真實建築與來源資料對帳，並修補 148 處地面層／裙樓落差。
     [開啟 demo](https://kttcat.github.io/ProjectGO/tst/)
-  - Townplace：the-seed 的示範世界與連結場，是空間原型，
-    不是遊戲產品。
+  - Townplace：the-seed 的示範世界與連結場，
+    不是販售的產品。
     [開啟 demo](https://kttcat.github.io/ProjectGO/townplace/)
 - **[SAO 100 Floors](https://github.com/waterdolphinkiller/sao-100-floors)**：
   第 7 層層主，負責 Lectio 山城。

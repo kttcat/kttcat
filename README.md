@@ -14,7 +14,7 @@ Read this in [繁體中文](README.zh-TW.md).
     with 148 ground-level / podium repairs.
     [Open demo](https://kttcat.github.io/ProjectGO/tst/)
   - Townplace, the demonstration world and meeting place of
-    the-seed — a spatial prototype, not a game product.
+    the-seed — not a product for sale.
     [Open demo](https://kttcat.github.io/ProjectGO/townplace/)
 - **[SAO 100 Floors](https://github.com/waterdolphinkiller/sao-100-floors)**
   — keeper of Floor 007: Lectio, a terraced mountain city.
