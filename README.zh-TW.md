@@ -15,7 +15,8 @@ English version: [README.md](README.md)
     不是販售的產品。
     [開啟 demo](https://kttcat.github.io/ProjectGO/townplace/)
 - **[SAO 100 Floors](https://github.com/waterdolphinkiller/sao-100-floors)**：
-  第 7 層層主，負責 Lectio 山城。
+  第 7 層層主，負責 Lectio 山城
+  （[#652](https://github.com/waterdolphinkiller/sao-100-floors/pull/652) 山城開放已合併）。
   [已合併 PR](https://github.com/waterdolphinkiller/sao-100-floors/pulls?q=is%3Apr+author%3Akttcat+is%3Amerged)
 - **[the-seed](https://github.com/waterdolphinkiller/the-seed)**：
   貢獻 Web3D 世界包技法筆記

@@ -17,7 +17,8 @@ Read this in [繁體中文](README.zh-TW.md).
     the-seed — not a product for sale.
     [Open demo](https://kttcat.github.io/ProjectGO/townplace/)
 - **[SAO 100 Floors](https://github.com/waterdolphinkiller/sao-100-floors)**
-  — keeper of Floor 007: Lectio, a terraced mountain city.
+  — keeper of Floor 007: Lectio, a terraced mountain city
+  (opened in [#652](https://github.com/waterdolphinkiller/sao-100-floors/pull/652), merged).
   [Merged PRs](https://github.com/waterdolphinkiller/sao-100-floors/pulls?q=is%3Apr+author%3Akttcat+is%3Amerged)
 - **[the-seed](https://github.com/waterdolphinkiller/the-seed)** —
   contributed a Web3D world-pack techniques note
