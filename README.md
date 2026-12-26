@@ -1,7 +1,7 @@
 # kttcat
 
 Open source builder working between spatial data and interactive 3D
-cities. Based in Hong Kong, building toward Taipei.
+cities. Based in Hong Kong.
 
 Read this in [繁體中文](README.zh-TW.md).
 
