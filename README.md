@@ -10,7 +10,7 @@ Read this in [繁體中文](README.zh-TW.md).
 | Project | Problem | Proof / Quick start |
 | --- | --- | --- |
 | [ProjectGO](https://github.com/kttcat/ProjectGO) | Public spatial data is hard to walk through, check, and discuss in 3D | [Tsim Sha Tsui demo](https://kttcat.github.io/ProjectGO/tst/) — 460 real buildings reconciled against Open3Dhk / CSDI data, 148 ground-level / podium repairs |
-| [workflow-skills](https://github.com/kttcat/workflow-skills) | AI agents skip verification, approval, and delivery discipline | Nine learned workflow skills for Muse, learned the hard way |
+| [workflow-skills](https://github.com/kttcat/workflow-skills) | AI agents skip verification, approval, and delivery discipline | Nine learned workflow skills for AI agents, learned the hard way |
 | [tiered-review](https://github.com/kttcat/tiered-review) | One approval rule does not fit every agent action | Three tiers: approve before high-risk, review after low-risk, log routine work |
 | [sqlite-audit-log](https://github.com/kttcat/sqlite-audit-log) | Agent work leaves no paper trail anyone can audit | Append-only SQLite log, controlled vocabulary, batch issue tracking |
 
