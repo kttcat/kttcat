@@ -1,6 +1,6 @@
 # kttcat
 
-在空間資料與互動 3D 城市之間做作品的開源創作者。身在香港，朝台北前進。
+在空間資料與互動 3D 城市之間做作品的香港開源創作者。
 
 English version: [README.md](README.md).
 
