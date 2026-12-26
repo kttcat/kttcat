@@ -3,6 +3,8 @@
 Open source builder working between spatial data and interactive 3D
 cities. Based in Hong Kong.
 
+Three.js · WebGL/WebGPU · GIS / spatial data · MCP · deterministic AI workflow validators
+
 Read this in [繁體中文](README.zh-TW.md).
 
 ## What I build

@@ -2,6 +2,8 @@
 
 在空間資料與互動 3D 城市之間做作品的香港開源創作者。
 
+Three.js · WebGL/WebGPU · GIS／空間資料 · MCP · 確定性 AI 工作流驗證器
+
 English version: [README.md](README.md).
 
 ## 我做的東西
