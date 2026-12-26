@@ -9,7 +9,7 @@ English version: [README.md](README.md).
 | 專案 | 問題 | 證明 / 快速開始 |
 | --- | --- | --- |
 | [ProjectGO](https://github.com/kttcat/ProjectGO) | 公開空間資料很難在 3D 裡走進去、核對與討論 | [尖沙咀 demo](https://kttcat.github.io/ProjectGO/tst/) — 460 棟真實建築已與 Open3Dhk / CSDI 資料對帳，148 處地面層 / 裙樓修補 |
-| [workflow-skills](https://github.com/kttcat/workflow-skills) | AI agent 會跳過驗證、核准與交付紀律 | 為 Muse 寫的九個工作流技能，都是吃過虧學來的 |
+| [workflow-skills](https://github.com/kttcat/workflow-skills) | AI agent 會跳過驗證、核准與交付紀律 | 為 AI agents 寫的九個工作流技能，都是吃過虧學來的 |
 | [tiered-review](https://github.com/kttcat/tiered-review) | 一套核准規則套不下所有 agent 動作 | 三層：高風險先核准、低風險事後審查、日常工作留紀錄 |
 | [sqlite-audit-log](https://github.com/kttcat/sqlite-audit-log) | agent 的工作沒有任何人能稽核的紙本軌跡 | 只追加的 SQLite 紀錄、受控詞彙、批次 issue 追蹤 |
 
